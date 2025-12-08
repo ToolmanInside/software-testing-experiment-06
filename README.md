@@ -8,12 +8,14 @@
 ## 实验内容
 
 1. 克隆并按照README说明配置Defects4J，https://github.com/ToolmanInside/defects4j
-2. 运行Defects4J提供的所有测试用例，并统计所有测试用例的statement coverage（语句覆盖）以及condition coverage（条件覆盖）率。如果自己编写额外测试用例加分
+2. 运行Defects4J提供的所有测试用例，并统计所有测试用例的statement coverage（语句覆盖）以及condition coverage（条件覆盖）率
 3. 分析失败的测试用例（failing test cases），寻找根因
 
 ## 注意事项
 1. 在报告中应体现：
    1) 正确配置Defects4J
-   2) 测试用例运行截图，语句覆盖以及条件覆盖率截图
-   3) 测试用例失败的原因
-2)  
+   2) 测试计划的设计与实现
+   3) 测试用例运行截图，语句覆盖以及条件覆盖率截图
+   4) 测试用例失败的原因
+2)  DDL：2025-12-31 23:59:59
+3)  提交地址：https://docs.qq.com/form/page/DYndzcnJ6WHNwSk11
