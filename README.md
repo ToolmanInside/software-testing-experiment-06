@@ -9,7 +9,7 @@
 
 1. 克隆并按照README说明配置Defects4J，https://github.com/ToolmanInside/defects4j
 2. 从Defects4J中选取一个项目，运行该项目的所有测试用例，并统计所有测试用例的statement coverage（语句覆盖）以及condition coverage（条件覆盖）率
-3. 分析失败的测试用例（failing test cases），寻找根因
+3. 根据失败的测试用例（failing test cases），分析Bug的根因
 
 ## 注意事项
 1. 在报告中应体现：
