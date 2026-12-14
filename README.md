@@ -17,5 +17,5 @@
    2) 测试计划的设计与实现
    3) 测试用例运行截图，语句覆盖以及条件覆盖率截图
    4) 根据失败的测试用例，分析Bug的根因
-2)  DDL：2025-12-31 23:59:59
-3)  提交地址：https://docs.qq.com/form/page/DYndzcnJ6WHNwSk11
+2)  DDL：2026-12-29 23:59:59
+3)  提交地址：https://docs.qq.com/form/page/DYkt1VkpmV1BkbVZV
